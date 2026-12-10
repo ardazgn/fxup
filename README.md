@@ -32,17 +32,17 @@ Existing updaters download whatever the channel points at and hope for the best.
 Requires Node.js 18.17 or newer and a `tar` that can read `.tar.xz` (Linux) or the built-in
 `C:\Windows\System32\tar.exe` (Windows 10/11, reads `.zip`, `.7z` and `.tar.xz`).
 
-Once published to npm:
+From npm (the package is `@ardazgn/fxup`, the command is `fxup`):
 
 ```sh
-npx fxup status            # run without installing
-npm install -g fxup        # or install globally
+npx @ardazgn/fxup status   # run without installing
+npm install -g @ardazgn/fxup   # or install globally, then run `fxup`
 ```
 
 From source:
 
 ```sh
-git clone <this repo> && cd fxup
+git clone https://github.com/ardazgn/fxup && cd fxup
 npm install                # also builds dist/ (prepare script)
 node dist/bin.js --help    # or: npm link && fxup --help
 ```

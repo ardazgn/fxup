@@ -1,5 +1,5 @@
 {
-  "name": "fxup",
+  "name": "@ardazgn/fxup",
   "version": "0.1.0",
   "description": "Safe FiveM/RedM FXServer artifact updater: download, trial-boot, roll back automatically, skip community-flagged broken builds.",
   "keywords": [
@@ -48,5 +48,8 @@
   "homepage": "https://github.com/ardazgn/fxup#readme",
   "bugs": {
     "url": "https://github.com/ardazgn/fxup/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
