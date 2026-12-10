@@ -33,11 +33,20 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "prepublishOnly": "npm test"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
     "typescript": "^5.7.0",
     "vitest": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ardazgn/fxup.git"
+  },
+  "homepage": "https://github.com/ardazgn/fxup#readme",
+  "bugs": {
+    "url": "https://github.com/ardazgn/fxup/issues"
   }
 }
