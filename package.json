@@ -1,0 +1,43 @@
+{
+  "name": "fxup",
+  "version": "0.1.0",
+  "description": "Safe FiveM/RedM FXServer artifact updater: download, trial-boot, roll back automatically, skip community-flagged broken builds.",
+  "keywords": [
+    "fivem",
+    "redm",
+    "fxserver",
+    "artifacts",
+    "updater",
+    "cfx",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "Arda Ozgun",
+  "type": "module",
+  "bin": {
+    "fxup": "dist/bin.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "fxup.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

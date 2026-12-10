@@ -1,0 +1,27 @@
+{
+  "installDir": "/opt/fxserver",
+  "serverDataPath": "/opt/fxserver/server-data",
+  "platform": "auto",
+  "channel": "recommended",
+  "keepBuilds": 3,
+  "trialBoot": {
+    "enabled": true,
+    "args": [
+      "+set",
+      "sv_lan",
+      "1",
+      "+exec",
+      "server.cfg"
+    ],
+    "timeoutSeconds": 180,
+    "stableSeconds": 60,
+    "successPattern": "Started resource",
+    "failurePatterns": [
+      "Segmentation fault",
+      "SIGSEGV",
+      "Unhandled exception",
+      "FATAL ERROR",
+      "Could not bind on"
+    ]
+  }
+}
